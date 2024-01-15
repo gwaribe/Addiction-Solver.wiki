@@ -14,7 +14,7 @@
 > After you've filled out the sections, you can delete these instructions.
 
 ## Goal
-[our goal is to develop a web application that helps individuals overcome specific addictions fostering a sense of community and motivation]
+our goal is to develop a web application that helps individuals overcome specific addictions fostering a sense of community and motivation
 
 ## Project Information
 
