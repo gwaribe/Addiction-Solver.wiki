@@ -1,4 +1,4 @@
-# [Project] Team Charter
+# [Addiction Solver] Team Charter
 
 > **Instructions**
 >
@@ -14,14 +14,13 @@
 > After you've filled out the sections, you can delete these instructions.
 
 ## Goal
-
-[statement of your team's goal]
+[our goal is to develop a web application that helps individuals overcome specific addictions fostering a sense of community and motivation]
 
 ## Project Information
 
-- Project Proposal: [link]
+- Project Proposal: [[link](https://docs.google.com/document/d/1x-_9JU2I_fBs7blB4YihkN6UsgGSnMMSf4OwW2KUcAo/edit?usp=sharing)]
 - Repository: [link]
-- Planning documents: [links]
+- Planning documents: [[links](https://docs.google.com/document/d/1R-qxLhmbJUWR2mgGblzwvPatyzMjvwHHdEPnES9iffM/edit)]
 
 ## Processes
 
