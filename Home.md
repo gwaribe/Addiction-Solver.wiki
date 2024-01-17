@@ -1,6 +1,6 @@
 ## Team Members
 
-- Granton Waribe (Samboja651)
+- Granton Waribe (Samboja651) 
 - [Member Name 3] ([GitHub Alias])
 - [Member Name 1] ([GitHub Alias])
 - [Member Name 4] ([GitHub Alias])
