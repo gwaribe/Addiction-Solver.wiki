@@ -1,8 +1,8 @@
 ## Team Members
 
-- Granton Waribe (Samboja651) 
-- [Member Name 3] ([GitHub Alias])
-- [Member Name 1] ([GitHub Alias])
+- Granton (Samboja651) 
+- Queenwyne (Queenwyne)
+- Joram (Joram-Tech)
 
 ## Project Materials
 
