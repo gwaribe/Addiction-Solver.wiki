@@ -7,7 +7,7 @@ To develop an Addiction Solver Web Application that guides individuals to overco
 
 - Project Proposal: [link](https://docs.google.com/document/d/1x-_9JU2I_fBs7blB4YihkN6UsgGSnMMSf4OwW2KUcAo/edit?usp=sharing)
 - Repository: [link](https://github.com/Samboja651/Addiction-Solver)
-- Planning documents: [link](https://docs.google.com/document/d/1R-qxLhmbJUWR2mgGblzwvPatyzMjvwHHdEPnES9iffM/edit)
+- Planning documents: [link](https://docs.google.com/document/d/1ymHEeuEwi7A1Qs88EJ0m9sPSxDfwsDQfof0KiyiCizs/edit)
 
 ## Processes
 
