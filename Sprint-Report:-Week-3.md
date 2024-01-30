@@ -28,8 +28,9 @@ What tasks will your team complete? What features will your team build?
 ## Week4 Task Allocation
 * Granton - Improve the Success stories feature
 * Joram - Develop the Anonymity feature
-* Queen - Develop the educational resources and help page
-* David - Connect form data to programs in the help page.
+* Queen - Develop the help page
+* David - Develop the educational resources
+
 
 ## Any other notes or observations from this week?
 Thanks to each Team member for developing week3 tasks, Kudos!
